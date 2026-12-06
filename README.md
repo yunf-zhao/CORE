@@ -1,7 +1,8 @@
+
 # CORE
 
 This repository is the official implementation of "[CORE: In-Context Reconstruction for Unified Tabular Anomaly Detection](https://arxiv.org/pdf/2607.27615)", accepted by AAAI 2027.
-
+<img width="1078" height="403" alt="pipeline" src="https://github.com/user-attachments/assets/1537a845-506b-4c8f-a936-54902e235241" />
 # Setup
 
 ```bash
